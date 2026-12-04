@@ -1,0 +1,85 @@
+{
+  "from_report": "N200",
+  "to_report": "N201",
+  "from_reporting_date": "2026-11-30",
+  "to_reporting_date": "2026-12-01",
+  "confirmed_cases": {
+    "previous": 12426,
+    "latest": 12484,
+    "change": 58
+  },
+  "confirmed_deaths": {
+    "previous": 6122,
+    "latest": 6162,
+    "change": 40
+  },
+  "health_zones": {
+    "previous_count": 36,
+    "latest_count": 36,
+    "new_health_zones": [],
+    "largest_increases": [
+      {
+        "health_zone": "Beni",
+        "change": 20,
+        "latest": 1146
+      },
+      {
+        "health_zone": "Oicha",
+        "change": 5,
+        "latest": 196
+      },
+      {
+        "health_zone": "Mutwanga",
+        "change": 2,
+        "latest": 170
+      },
+      {
+        "health_zone": "Watsa",
+        "change": 1,
+        "latest": 22
+      },
+      {
+        "health_zone": "Kyondo",
+        "change": 1,
+        "latest": 64
+      },
+      {
+        "health_zone": "Lubero",
+        "change": 1,
+        "latest": 53
+      },
+      {
+        "health_zone": "Musienene",
+        "change": 1,
+        "latest": 194
+      }
+    ]
+  },
+  "response": {
+    "contact_followup_rate_previous": null,
+    "contact_followup_rate_latest": null,
+    "contacts_under_followup_latest": 0,
+    "contacts_seen_latest": 0,
+    "alerts_reported_latest": 0,
+    "alerts_investigated_latest": 0,
+    "alert_investigation_rate_latest": null,
+    "samples_analysed_latest": 0,
+    "positive_samples_latest": 0,
+    "travellers_total_latest": 0,
+    "travellers_screened_latest": 0,
+    "poe_screening_coverage_latest": null
+  },
+  "uganda": {
+    "as_of_date": "2026-07-28",
+    "confirmed_cases": 20,
+    "confirmed_deaths": 2,
+    "imported_cases": 15,
+    "local_cases": 5,
+    "new_cases_last_24h": 0,
+    "no_reported_increase_days": 53,
+    "last_reported_increase_date": "2026-06-05",
+    "trend_basis": "daily_confirmation_chart",
+    "trend_status": "no_recent_increase",
+    "source_url": "https://evd-daily.health.go.ug/"
+  }
+}
