@@ -1,0 +1,92 @@
+{
+  "from_report": "N205",
+  "to_report": "N206",
+  "from_reporting_date": "2026-12-05",
+  "to_reporting_date": "2026-12-06",
+  "confirmed_cases": {
+    "previous": 12758,
+    "latest": 12840,
+    "change": 82
+  },
+  "confirmed_deaths": {
+    "previous": 6332,
+    "latest": 6384,
+    "change": 52
+  },
+  "health_zones": {
+    "previous_count": 36,
+    "latest_count": 33,
+    "new_health_zones": [
+      "Miti-Murhesa"
+    ],
+    "largest_increases": [
+      {
+        "health_zone": "Bafwasende",
+        "change": 16,
+        "latest": 19
+      },
+      {
+        "health_zone": "Mutwanga",
+        "change": 9,
+        "latest": 201
+      },
+      {
+        "health_zone": "Oicha",
+        "change": 5,
+        "latest": 216
+      },
+      {
+        "health_zone": "Miti-Murhesa",
+        "change": 3,
+        "latest": 3
+      },
+      {
+        "health_zone": "Kalunguta",
+        "change": 3,
+        "latest": 145
+      },
+      {
+        "health_zone": "Katwa",
+        "change": 3,
+        "latest": 744
+      },
+      {
+        "health_zone": "Musienene",
+        "change": 2,
+        "latest": 207
+      },
+      {
+        "health_zone": "Watsa",
+        "change": 1,
+        "latest": 28
+      }
+    ]
+  },
+  "response": {
+    "contact_followup_rate_previous": null,
+    "contact_followup_rate_latest": null,
+    "contacts_under_followup_latest": 0,
+    "contacts_seen_latest": 0,
+    "alerts_reported_latest": 0,
+    "alerts_investigated_latest": 0,
+    "alert_investigation_rate_latest": null,
+    "samples_analysed_latest": 0,
+    "positive_samples_latest": 0,
+    "travellers_total_latest": 0,
+    "travellers_screened_latest": 0,
+    "poe_screening_coverage_latest": null
+  },
+  "uganda": {
+    "as_of_date": "2026-07-28",
+    "confirmed_cases": 20,
+    "confirmed_deaths": 2,
+    "imported_cases": 15,
+    "local_cases": 5,
+    "new_cases_last_24h": 0,
+    "no_reported_increase_days": 53,
+    "last_reported_increase_date": "2026-06-05",
+    "trend_basis": "daily_confirmation_chart",
+    "trend_status": "no_recent_increase",
+    "source_url": "https://evd-daily.health.go.ug/"
+  }
+}
