@@ -1,0 +1,107 @@
+{
+  "from_report": "N206",
+  "to_report": "N207",
+  "from_reporting_date": "2026-12-06",
+  "to_reporting_date": "2026-12-07",
+  "confirmed_cases": {
+    "previous": 12840,
+    "latest": 12888,
+    "change": 48
+  },
+  "confirmed_deaths": {
+    "previous": 6384,
+    "latest": 6416,
+    "change": 32
+  },
+  "health_zones": {
+    "previous_count": 33,
+    "latest_count": 48,
+    "new_health_zones": [
+      "Beni",
+      "Biena",
+      "Boma Mangbetu",
+      "Butembo",
+      "Goma",
+      "Lolwa",
+      "Mahagi",
+      "Mambasa",
+      "Mandima",
+      "Mangala",
+      "Mongbwalu",
+      "Nizi",
+      "Nyankunde",
+      "Rimba",
+      "Rwampara",
+      "Tchomia"
+    ],
+    "largest_increases": [
+      {
+        "health_zone": "Rwampara",
+        "change": 1312,
+        "latest": 1312
+      },
+      {
+        "health_zone": "Beni",
+        "change": 1266,
+        "latest": 1266
+      },
+      {
+        "health_zone": "Nizi",
+        "change": 923,
+        "latest": 923
+      },
+      {
+        "health_zone": "Mandima",
+        "change": 766,
+        "latest": 766
+      },
+      {
+        "health_zone": "Mongbwalu",
+        "change": 761,
+        "latest": 761
+      },
+      {
+        "health_zone": "Mangala",
+        "change": 492,
+        "latest": 492
+      },
+      {
+        "health_zone": "Butembo",
+        "change": 374,
+        "latest": 374
+      },
+      {
+        "health_zone": "Mambasa",
+        "change": 206,
+        "latest": 206
+      }
+    ]
+  },
+  "response": {
+    "contact_followup_rate_previous": null,
+    "contact_followup_rate_latest": null,
+    "contacts_under_followup_latest": 0,
+    "contacts_seen_latest": 0,
+    "alerts_reported_latest": 0,
+    "alerts_investigated_latest": 0,
+    "alert_investigation_rate_latest": null,
+    "samples_analysed_latest": 0,
+    "positive_samples_latest": 0,
+    "travellers_total_latest": 0,
+    "travellers_screened_latest": 0,
+    "poe_screening_coverage_latest": null
+  },
+  "uganda": {
+    "as_of_date": "2026-07-28",
+    "confirmed_cases": 20,
+    "confirmed_deaths": 2,
+    "imported_cases": 15,
+    "local_cases": 5,
+    "new_cases_last_24h": 0,
+    "no_reported_increase_days": 53,
+    "last_reported_increase_date": "2026-06-05",
+    "trend_basis": "daily_confirmation_chart",
+    "trend_status": "no_recent_increase",
+    "source_url": "https://evd-daily.health.go.ug/"
+  }
+}
