@@ -1,0 +1,1631 @@
+
+--- PAGE 1 ---
+
+  
+1 
+< 
+ 
+ 
+ 
+ 
+    
+ 
+ 
+ 
+Rapport de Situation de la 17e Épidémie de la maladie à Virus EBOLA /RDC 
+ 
+SitRep N°214/MVE-BDBV/14/12/2026 
+            Date de rapportage : 14 décembre 2026            Date de publication : 15 décembre 2026 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Provinces touchées et zones de santé touchées 
+ 
+Résumé des points clés au cours des dernières 24 heures 
+ 
+Les principaux acquis de la journée du 14 décembre 2026 sont l’absence de nouvelle 
+zone de santé touchée. Le nombre de guéris du jour est en hausse (31 contre 8 la 
+veille).  
+Toutefois, 68 nouveaux cas confirmés ont été notifiés, contre 67 la veille (1,5 %), répartis 
+entre l’Ituri (27), le Nord-Kivu (38) et Haut-Uélé (3). L’Ituri et le Nord-Kivu concentrent 95,6 % 
+des nouveaux cas. 
+Au total, 43 décès confirmés, dont 26 communautaires et 17 intra-CTE, ont été rapportés, 
+soit une augmentation (19,4 %) par rapport à la veille. Les décès intra-CTE enregistrent 
+néanmoins une augmentation de 142,9 %. 
+Depuis le début de l’épidémie, 13 346 cas confirmés, dont 6 678 décès, ont été enregistrés, 
+soit une létalité globale de 50,0 %. L’Ituri demeure l’épicentre de l’épidémie avec 64,7% des 
+cas cumulés, tandis que le Nord-Kivu présente une létalité de 57,1 %, supérieure à la 
+moyenne nationale. 19 zones de santé ont atteint au moins 42 jours sans nouveau cas 
+confirmé, tandis que 5 autres totalisent entre 22 et 42 jours sans nouveau cas, traduisant 
+des avancées dans l'interruption des chaînes de transmission. 
+Par ailleurs, 272 professionnels de première ligne (PPL) ont été affectés par la MVE-17, 
+principalement en Ituri (180), au Nord-Kivu (47), au Haut-Uélé (32), dans la Tshopo (12) et 
+au Bas-Uélé (1). 
+ 
+8 Provinces touchées 
+Haut-Uélé, Ituri, Nord-
+Kivu, Sud-Kivu, 
+Tshopo, Bas-Uélé, Sud 
+Ubangi, et Nord 
+Ubangi 
+69 Zones de santé 
+touchées sur 178 
+(38,8 %) 
+249 Aires de santé 
+touchées 
+Sur 3104 (8,0%) 
+ 
+CUMUL DES CAS 
+    13 346 
+ 
+CUMUL DES DÉCÈS 
+CONFIRMÉS 
+   6 678 
+ 
+ 
+CUMUL DES 
+GUÉRIS 
+3760 
+TAUX DE SUIVI DES 
+CONTACTS  
+(Du Jour) 
+74,4% 
+ 
+                            
+LETALITE 
+50,0% 
+PATIENTS EN 
+ISOLEMENT/CTE 
+1104  
+FAITS SAILLANTS (dernières 24h) 
+ 
+Aucune nouvelle zone de santé touchée au cours des dernières 24 heures.  
+ 
+Au 14 décembre, il y a eu une notification de 68 cas confirmés dont 43 décès (26 communautaires et 17 
+intra-CTE) 
+Un travail sur l’harmonisation et la conciliation des données est en cours de réalisation entre l’équipe du 
+pilier Gestion des Données et les provinces de l’Ituri et de Tshopo. Une réunion d’harmonisation avec les 
+parties prenantes sera tenue pour validation. 
+ 
+ 
+TASK FORCE PRÉSIDENTIELLE EBOLA 17 
+Ministère de la Santé Publique, Hygiène et Prévoyance Sociale 
+Institut National de Santé Publique 
+Système de gestion de l’incident MVE17 
+
+
+--- PAGE 2 ---
+
+  
+2 
+Tableau 1. 
+Répartition des cas et décès confirmés par province touchée, au 14 décembre 2026. 
+Province 
+Nouveaux cas con-
+firmés(24h) 
+Cas confirmés 
+Décès (confirmés) 
+Létalité 
+Zones de santé tou-
+chées 
+Ituri 
+27 
+8632 
+4 123 
+47,8% 
+28/36 (77,8 %) 
+Nord-Kivu 
+38 
+3952 
+2 256 
+57,1% 
+18/34 (52,9 %) 
+Haut-Uélé 
+3 
+612 
+253 
+41,3% 
+8/13 (61,5 %) 
+Tshopo 
+0 
+121 
+38 
+31,4% 
+7/23 (30,4 %) 
+Sud-Kivu 
+0 
+3 
+1 
+33,3% 
+1/34 (2,9 %) 
+Bas-Uélé 
+0 
+13 
+4 
+30,8% 
+4/11 (36,4%) 
+Sud Ubangi 
+0 
+2 
+1 
+50,0% 
+1/16 (6,3%) 
+Nord Ubangi 
+0 
+11 
+2 
+18,2% 
+2/11 (18,2%) 
+Total 
+68 
+13 346 
+6 678 
+50,0% 
+69/178 (38,8 %) 
+Cinq des huit provinces touchées n’ont notifié aucun nouveau cas au cours des dernières 24 heures (Sud-Kivu, Bas-Uélé, Sud-
+Ubangi, Tshopo et Nord-Ubangi). Toutefois, la transmission demeure soutenue en Ituri et au Nord-Kivu, qui concentrent 95,6 % des 
+nouveaux cas et 94,3 % des cas cumulés. 
+L’Ituri reste la province la plus affectée, avec 77,8 % de ses zones de santé touchées, tandis que le Nord-Kivu enregistre la létalité 
+la plus élevée (57,1 %), contre une moyenne nationale de 50,0 %. La persistance de la transmission au Haut-Uélé et dans la Tshopo 
+nécessite le maintien des interventions ciblées. 
+Tableau 2. Répartition des cas et décès confirmés par province et zone au 14 décembre 2026 
+Province / Zone de 
+santé 
+Nombre cumulatif 
+Situation du jour (24h) 
+Cas (n) 
+Décès (n) Létalité 
+Nouv. Cas 
+Décès 
+communautaires 
+(Swab+) 
+Décès 
+confirmés 
+intra-CTE 
+Total décès confirmés 
+Ituri 
+8632 
+4123 
+47,8% 
+27 
+11 
+8 
+19 
+Adja 
+11 
+1 
+9,1% 
+ 
+ 
+ 
+0 
+Aru 
+28 
+9 
+32,1% 
+ 
+ 
+ 
+0 
+Ariwara 
+11 
+2 
+18,2% 
+ 
+ 
+ 
+0 
+Aungba 
+12 
+5 
+41,7% 
+ 
+ 
+ 
+0 
+Bambu 
+223 
+52 
+23,3% 
+ 
+ 
+ 
+0 
+Boga 
+2 
+2 
+100,0% 
+ 
+ 
+ 
+0 
+Bunia 
+2281 
+849 
+37,2% 
+6 
+3 
+1 
+4 
+Damas 
+41 
+10 
+24,4% 
+ 
+ 
+ 
+0 
+Drodro 
+19 
+9 
+47,4% 
+ 
+ 
+ 
+0 
+Fataki 
+99 
+33 
+33,3% 
+ 
+ 
+ 
+0 
+Gethy 
+11 
+7 
+63,6% 
+ 
+ 
+ 
+0 
+Kambala 
+4 
+1 
+25,0% 
+ 
+ 
+ 
+0 
+Kilo 
+47 
+18 
+38,3% 
+3 
+2 
+0 
+2 
+Komanda 
+199 
+125 
+62,8% 
+ 
+ 
+ 
+0 
+Lita 
+391 
+194 
+49,6% 
+1 
+1 
+0 
+1 
+Logo 
+14 
+11 
+78,6% 
+ 
+ 
+ 
+0 
+Lolwa 
+50 
+12 
+24,0% 
+1 
+0 
+0 
+0 
+Mahagi 
+7 
+2 
+28,6% 
+ 
+ 
+ 
+0 
+Mambasa 
+218 
+129 
+59,2% 
+1 
+0 
+1 
+1 
+Mandima 
+800 
+396 
+49,5% 
+8 
+1 
+1 
+2 
+Mangala 
+499 
+195 
+39,1% 
+1 
+0 
+0 
+0 
+Mongbwalu 
+769 
+388 
+50,5% 
+0 
+0 
+1 
+1 
+Nia-Nia 
+351 
+210 
+59,8% 
+ 
+ 
+ 
+0 
+
+
+--- PAGE 3 ---
+
+  
+3 
+Nizi 
+944 
+361 
+38,2% 
+2 
+1 
+3 
+4 
+Nyankunde 
+146 
+48 
+32,9% 
+ 
+ 
+ 
+0 
+Rimba 
+31 
+7 
+22,6% 
+ 
+ 
+ 
+0 
+Rwampara 
+1338 
+527 
+39,4% 
+4 
+3 
+1 
+4 
+Tchomia 
+86 
+27 
+31,4% 
+ 
+ 
+ 
+0 
+A ventiler  
+0 
+493 
+NA 
+ 
+ 
+ 
+0 
+Nord-Kivu 
+3952 
+2256 
+57,1% 
+38 
+14 
+9 
+23 
+Beni 
+1392 
+907 
+65,2% 
+19 
+7 
+7 
+14 
+Biena 
+34 
+14 
+41,2% 
+  
+  
+  
+0 
+Butembo 
+382 
+239 
+62,6% 
+0 
+0 
+1 
+1 
+Goma 
+1 
+0 
+0,0% 
+ 
+ 
+ 
+0 
+Kalunguta 
+155 
+80 
+51,6% 
+1 
+0 
+0 
+0 
+Katwa 
+784 
+511 
+65,2% 
+5 
+1 
+1 
+2 
+Kayna 
+3 
+2 
+66,7% 
+ 
+ 
+ 
+0 
+Kyondo 
+79 
+31 
+39,2% 
+ 
+ 
+ 
+0 
+Kibirizi 
+1 
+1 
+100,0% 
+ 
+ 
+ 
+0 
+Lubero 
+58 
+25 
+43,1% 
+  
+  
+  
+0 
+Mabalako 
+193 
+71 
+36,8% 
+2 
+0 
+0 
+0 
+Alimbongo 
+6 
+4 
+66,7% 
+ 
+ 
+ 
+0 
+Manguredjipa 
+16 
+5 
+31,3% 
+ 
+ 
+ 
+0 
+Masereka 
+79 
+25 
+31,6% 
+ 
+ 
+ 
+0 
+Musienene 
+222 
+111 
+50,0% 
+1 
+1 
+0 
+1 
+Mutwanga 
+228 
+97 
+42,5% 
+7 
+3 
+0 
+3 
+Oicha 
+240 
+105 
+43,8% 
+3 
+2 
+0 
+2 
+Vuhovi 
+79 
+28 
+35,4% 
+ 
+ 
+ 
+0 
+Haut-Uélé 
+612 
+253 
+41,3% 
+3 
+1 
+0 
+1 
+Boma Mangbetu 
+57 
+25 
+43,9% 
+  
+  
+  
+0 
+Dungu 
+1 
+1 
+100,0% 
+  
+  
+  
+0 
+Gombari 
+3 
+1 
+33,3% 
+  
+  
+  
+0 
+Isiro 
+131 
+62 
+47,3% 
+  
+  
+  
+0 
+Watsa 
+33 
+7 
+21,2% 
+1 
+0 
+0 
+0 
+Pawa 
+164 
+77 
+47,0% 
+1 
+0 
+0 
+0 
+Rungu 
+12 
+6 
+50,0% 
+  
+  
+  
+0 
+Wamba 
+211 
+74 
+35,1% 
+1 
+1 
+0 
+1 
+Tshopo 
+121 
+38 
+31,4% 
+0 
+0 
+0 
+0 
+Bafwasende 
+19 
+3 
+15,8% 
+  
+  
+  
+0 
+Kabondo 
+33 
+6 
+18,2% 
+  
+  
+  
+0 
+Lubunga 
+1 
+0 
+0,0% 
+  
+  
+  
+0 
+Makiso-Kisangani 
+50 
+20 
+40,0% 
+  
+  
+  
+0 
+Mangobo 
+11 
+8 
+72,7% 
+  
+  
+  
+0 
+Tshopo 
+6 
+0 
+0,0% 
+  
+  
+  
+0 
+Wanie-Rukula 
+1 
+1 
+100,0% 
+  
+  
+  
+0 
+Sud-Kivu 
+3 
+1 
+33,3% 
+0 
+0 
+0 
+0 
+Miti-Murhesa 
+3 
+1 
+33,3% 
+  
+  
+  
+0 
+Bas Uélé 
+13 
+4 
+30,8% 
+0 
+0 
+0 
+0 
+Buta 
+1 
+1 
+100,0% 
+  
+  
+  
+0 
+Viadana 
+6 
+1 
+16,7% 
+  
+  
+  
+0 
+Dakwa 
+1 
+0 
+0,0% 
+  
+  
+  
+0 
+Ganga 
+5 
+2 
+40,0% 
+  
+  
+  
+0 
+Sud Ubangi 
+2 
+1 
+50,0% 
+0 
+0 
+0 
+0 
+Bulu 
+2 
+1 
+50,0% 
+  
+  
+  
+0 
+Nord Ubangi 
+11 
+2 
+18,2% 
+0 
+0 
+0 
+0 
+Wapinda 
+7 
+2 
+28,6% 
+  
+  
+  
+0 
+
+
+--- PAGE 4 ---
+
+  
+4 
+Yakoma 
+4 
+0 
+0,0% 
+  
+  
+  
+0 
+Total 
+13346 
+6678 
+50,0% 
+68 
+26 
+17 
+43 
+ La transmission demeure principalement concentrée dans les zones de santé de Beni (19 cas),Mandima(8), Mutwanga 
+(7), Bunia (6), Katwa(5),Rwampara(4), Oicha(3) et Kilo (3) qui totalisent 80,9 % des nouveaux cas. Trois nouveaux cas 
+ont été notifiés dans le Haut-Uélé (Watsa,Pawa et Wamba). La situation reste particulièrement préoccupante à Beni, qui 
+concentre 26,9 % des décès communautaires du jour (7/26) et présente une létalité cumulée de 65,2 %. Les interventions 
+doivent être intensifiées dans ces foyers prioritaires. 
+Figure 1. Évolution quotidienne de c26 en RDC 
+ 
+2 par zone de santé.  
+ 
+1. COORDINATION 
+1.1. Principales actions 
+ 
+Les coordinations provinciales ont pris part aux réunions du SGI. Elles se sont concertées avec les ministères provin-
+ciaux et les partenaires (FHI360 STRID, JHPIEGO, RTI International, AFENET, MSF, OMS, UNFPA et FAO). 
+Elles ont suivi les activités des zones de santé ainsi que l'élaboration des plans d'action opérationnels (PAO) et des 
+plans de redressement. 
+Elles ont aussi apporté un appui transversal aux piliers pour les investigations, les transferts de patients, la déconta-
+mination et les EDS autour des cas confirmés et des décès communautaires. 
+ 
+1.2.  Défi majeur 
+L'harmonisation et la complétude du suivi opérationnel restent fragiles face à la faible complétude des rapports de 
+certaines zones de santé ou structures, aux contraintes de mobilité et de ressources sur le terrain, à la sous-utilisation 
+de cadres de concertation comme la cellule interzonale à Lolwa et aux tensions liées aux grèves de personnel de santé 
+ou aux résistances communautaires. 
+2. ACTIONS DE RIPOSTE PAR PILIER 
+ 
+2.1. 
+Surveillance épidémiologique 
+ 
+2.1.1. 
+Principales actions 
+Tableau 3. Situation des alertes notifiées par province pour la journée du 14 décembre 2026 
+Province 
+Report 
+Alertes 
+Reçues 
+Total alertes 
+Alertes 
+vérifiées et 
+validées (cas 
+suspect) 
+Alertes 
+vérifiées et 
+invalidées 
+(non-cas 
+suspect) 
+Nombre 
+de 
+suspects 
+investigu
+és 
+Nombre 
+de 
+suspects 
+investigu
+és et 
+transféré
+s au 
+CT/CTE 
+(du jour) 
+ 
+Vivant
+s 
+Décédé
+s 
+Vivant
+s 
+Décéd
+és 
+Vivante
+s 
+Décéd
+és 
+Vivant
+s 
+Décédés Vivan
+ts 
+Décédé
+s 
+ 
+  
+
+
+--- PAGE 5 ---
+
+  
+5 
+Haut-Uélé  
+5 
+0 
+68 
+5 
+73 
+5 
+10 
+5 
+63 
+0 
+15 
+9 
+ 
+Bas Uélé 
+0 
+0 
+128 
+3 
+128 
+3 
+17 
+3 
+111 
+0 
+19 
+0 
+ 
+Ituri 
+6 
+0 
+1 403 
+38 
+1409 
+38 
+87 
+38 
+1 322 
+0 
+125 
+73 
+ 
+Nord-Kivu 
+241 
+0 
+2 322 
+55 
+2563 
+55 
+220 
+54 
+2 343 
+1 
+192 
+154 
+ 
+Nord Ubangi 
+0 
+0 
+60 
+0 
+60 
+0 
+2 
+0 
+58 
+0 
+2 
+1 
+ 
+Sud Ubangi 
+3 
+0 
+24 
+0 
+27 
+0 
+5 
+0 
+22 
+0 
+0 
+0 
+ 
+Tshopo 
+8 
+5 
+338 
+12 
+346 
+17 
+15 
+17 
+331 
+0 
+5 
+5 
+ 
+Total Général 263 
+5 
+4 343 
+113 
+4 606 
+118 
+356 
+117 
+4 250 
+1 
+358 
+242 
+ 
+En date du 14 Décembre 2026, 4 724alertes ont été notifiées dans les sept provinces ayant transmis leurs données 
+(Bas-Uélé, Ituri, Nord Kivu, Sud Ubangi,Haut Uélé, Nord Ubangi et Tshopo), dont 4 606 alertes de personnes vivantes 
+et 118 décès. Au total 4 724 ont été vérifiées (100 %). Parmi elles, 473(10,0%) ont été validées comme cas suspects 
+et 4 251 (90,0%) invalidées. Sur les 473 alertes validées, seulement 358  ont été investiguées (75,7%) dont 242 ont 
+été transférés vers les CT/CTE (Tableau 3). 
+ 
+Province 
+Contacts sous suivi 
+Contacts vus 
+Taux de suivi 
+Ituri 
+4658 
+4151 
+89,1% 
+Haut-Uélé 
+2 174 
+1 682 
+77,4% 
+Nord-Kivu 
+21 239 
+14905 
+70,2% 
+Tshopo 
+771 
+722 
+93,6% 
+Nord Ubangi  
+0 
+0 
+NA 
+Sud Ubangi 
+NA 
+NA 
+NA 
+Bas-Uélé 
+NA 
+NA 
+NA 
+Total 
+28 842 
+21 460 
+74,4% 
+Le taux de suivi des contacts s’établit à 74,4% dans les quatre provinces ayant des contacts en cours de suivi en baisse 
+par rapport à la veille (79,0 %) mais toujours inférieur au seuil de 95 %, avec le taux le plus faible au Nord-Kivu (70,2 
+%) et Haut-Uélé (77,4%). 
+ 
+2.1.2. 
+Défi majeur 
+Refus d’isolement et de transfert vers les CT/CTE (10 (cas suspects non isolés dans la Tshopo, 38 sur les trois derniers 
+jours) et Résistance communautaire et faible remontée des alertes, y compris des décès communautaires, ainsi qu’une 
+faible proportion de prélèvements (swabs) réalisés sur les corps sans vie. 
+ 
+2.2. 
+  Point sur les activités de points de contrôle et points d’entrées (PoE/PoC) 
+2.2.1. 
+Principales actions 
+ 
+Ituri : 170 626 voyageurs enregistrés au 14/12 (contre 144 426 au 13/12), 98,4 % de complétude des rapports 
+(61/62), 96,0 % dépistés, 96,1 % ayant lavé les mains et 100 % sensibilisés ; 10 alertes du jour (8 vivants, 2 
+corps sans vie ; 7 validées, 7 investiguées en 24h, 4 transferts au CTE, 0 corps swabé/sécurisé en raison 
+notamment d'indisponibilités d'équipes ZS à Mahagi et d'ambulances à Nizi, plus 1 refus de transfert à Nizi et 
+1 invalidation à Iga Barrière) ; ouverture prévue de 2 nouveaux PoC près de Bunia (Bembeyi et Mwanga) et 
+d'un PoC à Kamaka. 
+ 
+Nord-Kivu : 58 896 voyageurs enregistrés ; 57 286 (97,3 %) dépistés, sensibilisés et passés au lavage des 
+mains, avec un taux de refus du lavage des mains de 2,7 % et 0 alerte notifiée ce jour et 16/23 sites straté-
+giques déclarés (69,6 %) et 60,9 % (14/23) de complétude des rapports au 14/12/2026. Déclenchement d'une 
+grève des PoC dans les ZS de Beni, Oicha et Mabalako en raison d'arriérés de primes de plus de 3 mois. 
+ 
+Tshopo :  100 % des PoC activés (30) et 100 % de complétude des rapports (26/26) ; 33 674 personnes 
+enregistrées (18 407 hommes, 15 267 femmes), 98,9 % dépistées (359 refus de dépistage soit 1,1 %), 98,5 % 
+(33 157) ayant lavé les mains (517 refus soit 1,5 %) et 100 % (33 674) sensibilisées ; 1 alerte notifiée au PoC 
+PK15 axe Banalia (douleur abdominale et asthénie physique), investiguée et invalidée. 
+
+
+--- PAGE 6 ---
+
+  
+6 
+ 
+Haut-Uélé : 52 032 passagers enregistrés, 51 911 dépistés (99,8 %) et 127 refus (0,2 %), avec une complé-
+tude des rapports de 5/17 (29 %) et 2 alertes remontées au PoC Pont Kibali (AS Toyota, ZS Watsa : deux 
+corps sans vie transférés au CTE par corbillard et swabés, en attente de résultats). 
+ 
+Bas-Uélé : Activation et fonctionnement des PoC Pk3 Zete et Maka dans la ZS de Bondo avec l'appui de 
+l'OMS ; 27/61 sites planifiés couverts (44 %) et 23/27 rapports reçus (85,2 %). Sur 9 590 voyageurs enregis-
+trés, 98,4 % ont été dépistés, 99 % se sont lavés les mains et 73 % sensibilisés ; 1 alerte notifiée (invalidée), 
+portant le cumul à 231 alertes notifiées, 43 validées, 21 corps sans vie et 0 confirmé. 
+ 
+Sud-Ubangi : 80 % de complétude des rapports ; 37 774 voyageurs enregistrés, dont 96 % dépistés, 96 % 
+ayant pratiqué le lavage des mains et 100 % sensibilisés, avec 0 alerte notifiée ni cas confirmé. 
+ 
+2.2.2. 
+Défi majeur 
+Refus de dépistage ou de lavage des mains, défiance/négation de la maladie chez certains voyageurs, besoin de 
+cabanes dans les PoE/PoC (Tshopo), extension du dispositif à prévoir (ex. : Bembeyi, Mwanga, Kamaka en Ituri) et 
+faible complétude des rapports dans certains cas (5/17 soit 29 % dans le Haut-Uélé).  
+2.3. 
+Laboratoire 
+2.3.1. 
+Principales actions 
+ 
+Nord-Kivu : 260 échantillons reçus au 14/12/2026, dont 229 analysés et 31 en cours et 25 positifs sur 133 
+nouveaux échantillons (19 % de positivité), 15 positifs sur 42 reprélèvements (36 %) et 14 positifs sur 54 
+échantillons de décès (26 %). 
+ 
+Tshopo : 0 nouveau cas confirmé/validé, 0 échantillon prélevé et réceptionné, 0 ré-prélèvement de cas négatif 
+ou positif et 0 cas positivé négativé rapportés dans le bloc du 13/12/2026 ; suivi quotidien des prélèvements, 
+transports, analyses et disponibilités en réactifs/consommables/EPI avec appui des partenaires (FHI360 
+STRID, JHPIEGO, RTI International, AFENET). 
+ 
+Haut-Uélé : 3/13 laboratoires rapportants (23,1 %), 24 échantillons (19 sang total et 5 swabs), 4 positifs, 20 
+négatifs et 3 positifs initiaux (2 vivants et 1 décès, avec 3 sang total). 
+ 
+Ituri : 245 échantillons reçus et testés le 14/12/2026 (0 en cours) : 93 nouveaux échantillons (77 négatifs, 16 
+positifs, 17,2 %), 88 ré-prélèvements (76 négatifs, 12 positifs, 13,6 %) et 64 échantillons de décès (53 négatifs, 
+11 positifs, 17,2 %), avec des détections notables à Bunia, Nizi, Rwampara, Kilo, Mandima, Mangala et Lolwa. 
+ 
+2.3.2. 
+Défi majeur 
+Nécessité de sécuriser le transport des échantillons, les intrants/réactifs/EPI et les équipements (ex. : acquisition d'un 
+véhicule de transport et d'un Thermo Flash en Tshopo), ainsi qu'une faible proportion de laboratoires rapportant dans 
+le Haut-Uélé (3/13 soit 23 %). 
+ 
+2.4. 
+ Prévention et Contrôle des Infections (PCI)  
+2.4.1. 
+Principales actions  
+ 
+Nord-Kivu : 15/44 rings ouverts (34 %), 14/24 ESS décontaminés (58,3 %) et 7/38 ménages décontaminés 
+(18,4 %), avec des écarts importants à Katwa, Kyondo, Kalunguta, Oicha et Musienene ; 0 PPL infecté 
+rapporté sur les cas du jour (0/36 au 13/12 et 0/21 remontés) et 13 756 litres d'eau fournis dans des lieux 
+publics (Oicha et Mutwanga). 
+ 
+Bas-Uélé : Suivi et accompagnement des prestataires dans 12 ESS de 3 ZS (Buta, Viadana, Ganga), briefing 
+de 68/68 prestataires de soins (100 %) et 24/24 hygiénistes (100 %) à Buta et Ganga, et suivi de la 
+fonctionnalité des triages et DLM. 
+ 
+Sud-Ubangi : 500 apprenants sensibilisés au centre Boyebi (section alphabétisation) sur les portes 
+d'entrée/sortie du virus, les mesures barrières et l'hygiène des mains. 
+ 
+Haut-Uélé : 3/3 ZS touchées couvertes (taux d'ouverture 100 %), 3/3 ménages décontaminés (100 %), 0 ESS 
+décontaminé et 0/0 ring ouvert rapporté ce jour, avec un cumul de 57 PPL infectés. 
+ 
+Ituri : 18/22 rings ouverts, 64/67 ménages décontaminés et 11/11 ESS décontaminés (0 école, 0 église) 
+répartis notamment à Bunia, Mandima, Nizi, Mangala et Rwampara. 
+ 
+Nord-Ubangi : 2/2 ESS suivis et accompagnés (100 %), 14 prestataires briefés dans les ESS (0 dotation ou 
+décontamination), renforcement de 9 hygiénistes du CTE sur la lingerie et l'usage des EPI, briefing de 5 PPL 
+de l'HGR sur les indicateurs PCI et la surveillance intrahospitalière, et réunion préparatoire au plan de 
+résilience PCI (MSP, Africa CDC). 
+ 
+Tshopo : Dotation en kits d'hygiène au CM Santé Plus (Makiso-Kisangani / MSF), évaluation du risque 
+d'exposition de 21 PPL du CTE Météo autour du cas 121 (cumul 100/140 PPL, dont 3 à haut risque), 
+suivi/accompagnement de 24 ESS dans 7 ZS avec briefing de 172 prestataires, et poursuite de la 
+décontamination des ménages/ESS/lieux de culte ; amélioration de scores PCI observée après mentorat, 
+mais des lacunes persistent (kits PCI dans 80/125 ESS, triage dans 51/125, approvisionnement/disponibilité 
+de l'eau et manque de partenaires WASH).  
+ 
+
+
+--- PAGE 7 ---
+
+  
+7 
+2.5. 
+Enterrements dignes et sécurisés (EDS) 
+ 
+Nord-Kivu : Flux opérationnels et alertes de décès suivis entre communauté, ESS et CTE/CT (avec notam-
+ment 1 corps non sécurisé à Kalunguta suite au refus du sac mortuaire et des perturbations liées à la grève 
+des prestataires à Beni) 
+ 
+Haut-Uélé : 6 alertes EDS, 3 EDS réalisées (2 échecs) (1 à Isiro, 1 à Watsa, 1 à Wamba) et 3 corps swabés 
+(3 échecs ; 1 report en fin de journée), avec des résistances communautaires signalées à Isiro, Wamba et 
+Watsa (notamment un corps sécurisé repris par la famille à Watsa et un autre déposé à la morgue). 
+ 
+Bas-Uélé : 3 alertes EDS (2 à Ganga, 1 à Bondo), 2 swabs réalisés (Ganga), 0 EDS réalisée et 3 gaps d'EDS 
+complet, avec planification de suivi dans 15 ESS et de décontamination/EDS au 15 décembre. 
+ 
+Ituri : 43 alertes EDS (dont 7 reports), 38/43 EDS réalisés (88 %), 38/38 corps swabés (3 échecs soit 7 %, 2 
+fin de) avec des reports à Mandima (6 alertes, 3 EDS, 6 swabs). 
+ 
+Tshopo : 11 alertes communautaires (5 Makiso, 3 Tshopo, 3 Kabondo) rapportées sans swab ni EDS réalisé 
+ce jour, avec recommandations visant à lever les blocages à la morgue, sécuriser les EDS liés à Kisanga et 
+renforcer la sensibilisation avec le pilier CREC. 
+ 
+2.5.1. 
+Défi majeur 
+Persistance d'écarts dans les structures sanitaires (kits PCI incomplets, zones de triage non effectives, approvisionne-
+ment/disponibilité en eau limité et manque de partenaires WASH en Tshopo) ainsi que besoins en kits et intrants PCI 
+(ex. : Lolwa en Ituri) et Résistances communautaires, échecs ou reports d'EDS/swabs, corps repris par des familles ou 
+déposés à la morgue avec blocages à lever et besoin de sécuriser certaines opérations (ex. : Haut-Uélé et Tshopo). 
+ 
+2.6. 
+Prise en charge holistique (PEC) 
+2.6.1. 
+Principales actions 
+ 
+Nord-Kivu : 679 patients en report (187 confirmés, 492 suspects), 171 admissions (11 confirmés, 160 
+suspects), 172 sorties (dont 12 guéris à Beni et Katwa, 146 non-cas, 1 sortie sans avis médical à Kyondo et 
+13 décès), portant l'effectif aux lits à 678 malades (176 confirmés, 502 suspects) dont 44 cas critiques 
+(notamment 32 à Beni et 7 à Katwa) et Occupation des lits rapportée à 429/562 globalement (176/289 
+confirmés ; 253/273 suspects) ; 25 ambulances disponibles, 28 appels et 28 courses réalisées dont 24 
+réussies (86 %). 
+ 
+Ituri : 311 patients aux lits (100 confirmés, 211 suspects dans l'indicateur de répartition ; taux d'occupation 
+de 29 % global, 39 % suspects, 19 % confirmés ; 77 nouvelles admissions tous suspects dont 2 en phase 
+avancée ; 86 sorties dont 17 guéris, 57 non cas, 12 décès dont 8 confirmés ; cumul de 2 593 guéris ; 26 
+malades critiques ; complétude 27/28, CTE Kasenyi injoignable) ; repas chauds servis à 278/281 patients (99 
+%, 3 sans alimentation à Makeke/Mandima), prise en charge nutritionnelle spécifique (LNPE/SLM, MAS, 
+MAM, adultes dénutris) et 18 distributions de rations sèches ; 38/40 ambulances opérationnelles (2 en panne), 
+17 mouvements, 20 évacuations et 3 transferts inter-CTE (3 confirmés de l'HGR Mandima vers le CTE 
+Mambasa). 
+ 
+Haut-Uélé : 21 patients aux lits (dont 11 confirmés et 10 suspects dans l'indicateur détaillé), 6 nouvelles 
+admissions (3 suspects, 3 confirmés), 9 sorties (2 guéris, 6 non-cas, 1 décès) , 0 évadé, 292 guéris cumulés 
+et un taux d'occupation des lits de 12 % globalement (11 % suspects, 13 % confirmés), 3 mouvements 
+d'ambulance et fourniture de 3 repas chauds à 21 patients, 27 PPL et 14 accompagnants dans les ZS de 
+Boma Mangbetu, Wamba, Pawa, Isiro et Watsa, avec un besoin signalé en nutriments pour régimes 
+spécifiques (notamment à Watsa). 
+ 
+Tshopo : 2 nouveaux suspects admis (dont 1 au CT Kongakonga ; 0 sortie), avec 5 patients actifs aux lits (2 
+confirmés et 2 suspects au CTE Météo ; 1 suspect au CT Kongakonga) et un taux d'occupation global de 11,4 
+% (5/44 lits ; 11,1 % au CTE Météo), Traitement expérimental (cumul de 86 confirmés traités : 3 avec MBP134 
+et 83 avec Remdesivir ; 57 guéris, 27 décès) et traitement post-expositionnel (cumul de 999 personnes : 792 
+achevés, 72 interrompus, 127 en cours, 8 absents) ; repas chauds servis à 2 confirmés, 3 suspects et 47 PPL 
+; besoins/défis signalés sur la pré-rupture d'EPI au CTE, les retards de réhabilitation de CT (Kabondo, Foyer, 
+Shukrani, Lubunga) et le manque de chaises. 
+ 
+Bas-Uélé : 63 suspects en report (0 confirmé), 9 nouvelles admissions de suspects (notamment 5 à Ganga 
+et 4 à Ango tous isolés ; 8 signalés à Bondo non isolés donc non comptabilisés) et 0 sortie déclarée, portant 
+l'effectif à 72 suspects au lit (0 confirmé). 
+ 
+Nord-Ubangi : 10 suspects restent au lit au 14/12/2026 (9 en report + 1 nouvelle admission ; 0 confirmé, 0 
+sortie, taux d'occupation des lits de 27 % globalement et 31 % pour les suspects). 
+ 
+Sud-Ubangi : 7 suspects au lit au 14/12/2026 (5 en report + 2 nouvelles admissions de suspects ; 0 confirmé, 
+0 sortie déclarée, taux d'occupation des lits de 12 %) et Reprise normale des activités dans les formations 
+sanitaires après plus de 80 jours sans cas confirmé, fréquentation régulière des soins de routine et maintien 
+de la vigilance/surveillance pour prévenir toute réémergence. 
+ 
+
+
+--- PAGE 8 ---
+
+  
+8 
+2.6.2. 
+Défi majeur 
+CTE débordé à Lolwa en Ituri (39 patients aux lits : 11 positifs, 28 suspects, nécessitant 4 tentes et la finalisation du 
+bâtiment de l'HGR) et retards de réhabilitation de centres de transit en Tshopo (Kabondo, Foyer, Shukrani, Lubunga) 
+et Pré-rupture d'EPI au CTE et manque de chaises en Tshopo, cas critiques et admissions en phase avancée en Ituri, 
+2 ambulances en panne sur 40, quelques patients sans alimentation (ex. : 3 patients à Makeke/Mandima en Ituri) et 
+besoin de nutriments pour régimes spécifiques (notamment à Watsa dans le Haut-Uélé), outre des lacunes de 
+complétude/joignabilité (ex. : CTE Kasenyi injoignable en Ituri). 
+ 
+2.7. 
+Vaccination 
+2.7.1. 
+ Principales actions 
+ 
+Haut-Uélé : 9 001 personnes pré-enregistrées au total (5 380 hommes, 3 621 femmes) ; 8 476 vaccinés au 
+total (4 861 hommes, 3 615 femmes), soit 94,2 % de couverture (10 100 doses reçues, 8 476 utilisées, 1 624 
+restantes  ; vaccination active signalée dans la ZS de Watsa). 
+ 
+Tshopo : aucune donnée de vaccination dans la présentation du 14/12/2026.  
+ 
+Nord-Kivu : 153 personnes vaccinées enregistrées sur 2 fiches dans 2 aires de santé (100 à Kyangike et 53 
+à Vungi, ZS de Butembo et Katwa), 0 contact à haut risque déclaré ce jour et 5 MAPI non graves notifiées (0 
+MAPI grave) et 9 949 doses administrées (5 291 hommes, 4 658 femmes ; 86,7 % âgés de 18 ans et plus ; 
+977 contacts à haut risque dont 972 à Beni) dans 7 ZS déclarantes (66,6 % à Beni), pour un stock restant de 
+550 doses (340 pour l'étude BRAVO et 210 pour la vaccination compassionnelle). 
+ 
+Ituri : Cumul de 6 189 vaccinés (2 690 femmes, 3 499 hommes, dont 65 femmes enceintes, 208 allaitantes, 
+2 enfants de 1–5 ans et 1 de 12–17 ans) sur les zones cartographiées rapportées (Bunia 3 151 , Rwampara 
+2 087 dont 15  du jour, Mongbwalu 949). 
+2.7.2. 
+Défi majeur 
+Finaliser la vaccination des personnes pré-enregistrées non encore vaccinées (525 au Haut-Uélé), gérer les stocks 
+restants (1 624  doses au Haut-Uélé, 238 doses à la Tshopo) et combler les écarts de couverture/PEP selon les zones 
+et foyers actifs. 
+ 
+2.8. 
+Communication sur les risques et engagement communautaire (CREC) 
+2.8.1. 
+Principales actions 
+ 
+Nord-Kivu :  4 489 visites à domicile (127 780 personnes touchées), 316 causeries éducatives (174 451 
+personnes), 85 communications de masse (153 662 personnes), 11 dialogues communautaires (2 900 
+personnes sensibilisées) et 33 briefings et Appui aux annonces de résultats, au listage des contacts, à la 
+décontamination et aux équipes EDS/surveillance/psy dans plusieurs ZS (Beni, Oicha, Kalunguta, Musienene, 
+Butembo, Lubero, Vuhovi) ; tensions signalées à Beni liées aux arriérés de paiement et à l'annonce de 
+manifestations. 
+ 
+Ituri : Sensibilisation d'environ 13 000 fidèles dans des églises à Rwampara et causerie éducative avec 
+leaders communautaires et 26 chefs de village à Makayanga (Komanda) ; par ailleurs, le tableau récapitulatif 
+CREC (complétude 8/28 ZS soit 28,6 %) rapporte 446 alertes communautaires (dont 201 décès), 21 
+feedbacks/infodémies reçus (19 résolus) et 1 incident reçu et résolu en 48h , l'appui autour des cas (pré-
+listage de 807 contacts autour de 13 cas confirmés, décontamination de 19/19 ménages, 25/31 EDS, 5/5 
+corps sécurisés/swabés, 7/7 annonces positives, 26/27 transferts de suspects) et des activités de 
+masse/VAD/causeries/médias, tout en soulignant la faible complétude des rapports, la faible couverture des 
+AS en acteurs CREC et l'insuffisance de mobilité. 
+ 
+Tshopo : 46 visites à domicile (265 personnes touchées), 1 sensibilisation de masse (466 personnes), 
+descente dans l'AS Tshopo 1 pour le suivi des contacts du cas 115 (43 personnes touchées, 1 introuvable), 
+appui à la décontamination dans l'AS Kwetu, réunion préparatoire à Kabondo (avec RTI) et sensibilisation de 
+120 étudiants à l'ISC-Kisangani avec listage de 104 personnes pour le cas 124. 
+ 
+Haut-Uélé : 210 causeries éducatives (4 852 personnes touchées), 5 VAD (181 personnes) et 5 
+sensibilisations (2 101 personnes, incluant les travailleurs KGM, un site de déplacés et des élèves à Isiro), 
+appui à la décontamination d'un ménage à Wamba et listage de contacts autour d'un décès communautaire 
+à Lassa (Wamba) ; 6 alertes communautaires notifiées (dont 2 alertes décès), 2 feedbacks/infodémies reçus 
+(0 résolu) en 48h (2 résolus ; source : hautuele.pptx, diapo 16) et 0 incident communautaire résolu en 48h. 
+ 
+Bas-Uélé : Réunion du pilier, visites à domicile des RECO (notamment à Bondo), sensibilisations de masse 
+(territoire de Bondo, EP Kulimo 2/AS Rubi à Buta, AS Bambili à Ganga, marché de l'AS Zapay à Ango), 
+causeries éducatives (professionnels, motards, élèves à Bondo), émissions radios et briefing avec la Croix-
+Rouge. 
+ 
+Nord-Ubangi : Visites à domicile à Yakoma et Wapinda (564 personnes), sensibilisation de masse à l'EP 
+Bwa Félix (251 personnes), causeries éducatives (67 personnes), briefing des U-Reporters et membres CPJ 
+à Gbadolite (26 personnes), préparation des suspects à la prise en charge à Yakoma et Wapinda (9 
+personnes), sensibilisation des leaders (6 personnes) et plaidoyer (2 personnes).  
+
+
+--- PAGE 9 ---
+
+  
+9 
+ 
+Sud-Ubangi : Visites à domicile dans les ZS de Bominenge, Gemena, Mbaya et Zongo (1 420 personnes 
+touchées), causeries éducatives à Gemena et Zongo (47 personnes) et sensibilisations de masse à Bulu et 
+Mbaya (570 personnes).  
+ 
+2.8.2. 
+Défi majeur 
+Agressions d'acteurs et grève du personnel de santé en Tshopo, insuffisance de mobilité pour les descentes terrain, 
+faible couverture des AS en acteurs CREC, faible remontée des feedbacks, retard de paiement des membres du pilier 
+(Tshopo) et faible complétude des rapports CREC des ZS (8/28 ZS soit 28,6 % en Ituri). 
+2.9. 
+Santé mentale et soutien psychosocial (SMSPS) 
+2.9.1. 
+Principales actions 
+ 
+Tshopo : 7/7 ZS notifiantes couvertes ; soutien psychologique à 2 cas confirmés en cours de suivi au CTE 
+Météo (100 %), psychoéducation de 2 suspects (CTE Météo et CT Kongakonga), 2 annonces de résultats 
+négatifs, psychoéducation de 210 personnes (dont 155 déplacés à Ste Marthe/Lubunga, 24 à Makiso-Kisan-
+gani, 3 à Tshopo, 10 accompagnants au CTE, 3 au CT Kongakonga et 5 PPL), accompagnement de 2 mé-
+nages et 2 résistances notifiées et Interventions autour des cas 122–123 (St Pierre/Makiso-Kisangani : an-
+nonce de résultats, préparation EDS/contacts/vaccination/PEP), cas 124 (Uzima/Lubunga : préparation à l'iso-
+lement et soutien familial) et évasion d'un suspect à St Luc (Kabondo) signalée au RECO ; besoins de forma-
+tion des APS à Wanierukula et d'appui en unités de communication et moto. 
+ 
+Ituri : soutien à 63/93 cas confirmés en cours de suivi, 29/77 nouveaux suspects et 98/134 suspects en cours, 
+140 accompagnants, 62 PPL, 28/32 guéris en communauté et 9/11 ménages d'enfants séparés/orphelins ; 57 
+enfants suivis, 26/26 en crèche, 7/17 guéris réinsérés, 55 annonces de résultats (14 positifs) et appui EDS/dé-
+contamination/contacts autour des cas notamment à Bunia, Rwampara, Mongbwalu, Mangala, Mambasa et 
+Mandima. 
+ 
+Haut-Uélé : Couverture de 6/8 ZS touchées ; suivi de 21 patients, 10 enfants, 26 accompagnants, 56 PPL et 
+6 membres de ménages, 5 annonces de résultats (dont 2 positifs), 1 appui EDS, 66,6 % d'enfants suivis en 
+crèche et 0 guéri réinséré.  
+ 
+Nord-Kivu : Interventions réalisées dans 9/9 ZS ayant notifié des cas (100 %) ; prise en charge de 40/51 cas 
+confirmés du jour (78,4 %) + 67 anciens cas confirmés, 184/204 nouveaux suspects (90,1 %) + 132 anciens 
+suspects, et 132 annonces de résultats (dont 35 positifs) et Suivi de 6/6 enfants en crèches (100 %) et 35/46 
+orphelins/enfants séparés (76,1 %) avec l'appui de l'UNICEF ; psychoéducation auprès de 133 hommes, 169 
+femmes et 65 enfants ; accompagnement de 162 ménages, 28/36 EDS (77,8 %), 56 PPL, 14/20 guéris suivis 
+(70 %) et 9 réinsérés, ainsi que la levée de résistances au transfert de cas confirmés à Beni, Mabalako et 
+Oicha. 
+ 
+2.9.2. 
+Défi majeur 
+Résistances communautaires et refus autour de la prise en charge/isolement, besoins de formation des APS (ex. : 
+Wanierukula en Tshopo) et manque d'appui logistique/communication (unités de communication, motos). 
+ 
+2.10. Logistique 
+2.10.1. Principales actions 
+ 
+Nord-Kivu : Livraison de carburant et d'huile moteur par Medair à Butembo, de 18 tablettes et accessoires à 
+Kyondo par Hope In Action (pour les RECO/SBC) et de 50 combinaisons Tyvek par l'OMS à Butembo et 
+Poursuite des travaux de construction de la salle de réunion à la ZS de Katwa (don du Gouvernement de la 
+RDC : deuxième couche de crépissage et préparation du sol pour le pavement). 
+ 
+Tshopo : Prospection sur l'île de Kisanga pour l'érection permanente d'une tente, suivi de la réhabilitation du 
+centre d'isolement de Makiso (INSP : compartimentage, sanitaires, crépissage) et du centre de transit de 
+Kabondo (OMS), appui à la mobilité des piliers et actualisation des stocks/base logistique. 
+ 
+2.10.2. Défi majeur 
+Déficit important en moyens de mobilité (114 motos manquantes et 2 pirogues motorisées pour Lubunga en Tshopo ; 
+1 véhicule et 3 motos demandés à Lolwa en Ituri), besoin en équipements (200 thermoflashs en Tshopo) et 
+suivi/achèvement des chantiers d'isolement/transit. 
+ 
+2.11. Sécurité 
+2.11.1. Principales actions 
+ 
+Bas-Uélé : Participation à la coordination provinciale du SGI, présence permanente des éléments de garde 
+et d'intervention, sécurisation de la riposte, réunion du pilier et suivi zonal dans une situation provinciale jugée 
+calme sauf imprévu ; préparation de la participation à la coordination sous la présidence du ministre provincial 
+de la Santé. 
+
+
+--- PAGE 10 ---
+
+  
+10 
+ 
+Nord-Kivu : Escorte et couverture sécuritaire de l'équipe EDS lors de l'inhumation d'un cas confirmé au ci-
+metière de Bundji, et rétablissement de l'ordre public au BCZS de Beni face à la mobilisation/grève des pres-
+tataires impayés de la riposte. 
+ 
+Tshopo : Tenue de la première réunion du pilier Sécurité/Tshopo avec les points focaux des partenaires pour 
+élaborer la cartographie des accès et incidents ; évaluation sanitaire de sortie de zone affectée portant le 
+cumul à 116 intervenants évalués (0 catégorie A, 15 catégorie B, 101 catégories C ; 80 d'organisations inter-
+nationales dont 67 MSF, 36 étatiques/RIA) et cumul de 2 MEDEVAC signalés. 
+ 
+2.11.2. Défi majeur 
+Départs ou voyages d'intervenants sans passage préalable par le bien-être, manque d'appui logistique au pilier sû-
+reté/sécurité et absence d'un local dédié à l'équipe du bien-être (Tshopo) 
+ 
+2.12. PSEA (Prévention de l'Exploitation et Abus Sexuels) 
+2.12.1. Principales actions 
+ 
+Nord-Kivu : Séances de sensibilisation sur la PSEA et les mécanismes/voies de signalement menées 
+notamment dans les ZS de Beni (IMC et Croix-Rouge), Katwa (avec l'appui de l'OMS) et Butembo (avec 
+l'appui de l'OMS) auprès de femmes, jeunes, membres de mutuelles et associations locales. 
+ 
+2.12.2. Défi majeur 
+Les défis du pilier PSEAH au Nord-Kivu tiennent à la faible couverture des zones de santé (8,8 %, soit 3/34 ZS), à 
+l'insuffisance des supports de sensibilisation et des codes de bonne conduite, à la non-maîtrise de la cartographie des 
+CBCM (à répertorier par chaque zone de santé dans un délai d'une semaine) ainsi qu'au manque de kits informatiques 
+et de fournitures de bureau pour le pilier. S'y ajoutent la nécessité de former et d'accompagner les points focaux dans 
+l'ensemble des zones touchées afin d'assurer un déploiement complet du mécanisme de prévention, d'atténuation et 
+de signalement. 
+ 
+ 
+ 
+ 
+ 
+ 
+Du 24 avril au 15 mai 2026, l'épidémie est passée de la 
+détection des premiers cas suspects à la confirmation 
+biologique du virus Ebola Bundibugyo, conduisant à la 
+déclaration officielle de la 17ᵉ épidémie de Maladie à 
+Virus Ebola en République Démocratique du Congo. 
+ 
+Entre le 17 et le 18 mai 2026, les autorités nationales, 
+avec l'appui des partenaires, ont renforcé la riposte par 
+la déclaration de l'urgence de santé publique de portée 
+nationale puis continentale, accompagnée de la 
+mobilisation des fonds. 
+CHRONOLOGIE DES FAITS CLÉS 
+Toutefois, 68 nouveaux cas confirmés ont été notifiés dans trois provinces, 
+soit une augmentation de 1,5 % par rapport à la veille (67 cas). La 
+transmission reste particulièrement marquée dans les zones de santé de 
+Beni (19 cas), Mandima (8), Mutwanga (7), Bunia (6), Katwa (5), Rwampara 
+(4), Oicha (3) et Kilo (3) 
+Les 43 décès confirmés, dont 26 communautaires et 17 intra-CTE, 
+représentent une augmentation (19,4 %) par rapport à la veille. 
+Le taux de suivi des contacts s’établit à 74,4% dans les quatre provinces 
+ayant des contacts en cours de suivi en baisse par rapport à la veille (79,0 
+%) mais toujours inférieur au seuil de 95 %, avec le taux le plus faible au 
+Nord-Kivu (70,2 %) et Haut-Uélé (77,4%). 
+La priorité demeure l’intensification des interventions dans les foyers 
+actifs, l’amélioration du suivi des contacts et la réduction des décès 
+communautaires. 
+ 
+MESSAGES CLÉS  
+  
+
+
+--- PAGE 11 ---
+
+  
+11 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Contact :  
+www.sante.gouv.cd 
+contact@sgiebola17.org 
+ 
+Numéro vert : 151.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Directeur Général de l’INSP 
+Dr MWAMBA KAZADI Dieudonné 
+E-mail : dieudonne.mwamba@insp.cd 
+Incident Manager  
+Professeur Dr AHUKA MUNDEKE Steve 
+E-mail : steve.ahuka@unikin.ac.cd  
+ 
+Incident Manager Adjoint 
+Professeur Dr AKILIMALI ZALAGILE Pierre 
+ 
+Chargé des opérations 
+Dr KOMBE NGWAMA John 
+ 
+Equipe de rédaction  
+Dr AKILIMALI SIFA 
+Mr KANKU Benjamin 
+Mme KABWE TSHAUKE Deborah 
+ 
+ 
+ 
+ 
+TASK FORCE PRESIDENTIELLE EBOLA 17 
+Ministère de la Santé Publique, Hygiène et Prévoyance Sociale 
+Système de gestion de l’incident MVE17 
+ 
+  
