@@ -1,0 +1,90 @@
+{
+  "from_report": "N217",
+  "to_report": "N218",
+  "from_reporting_date": "2026-12-17",
+  "to_reporting_date": "2026-12-18",
+  "confirmed_cases": {
+    "previous": 13493,
+    "latest": 13566,
+    "change": 73
+  },
+  "confirmed_deaths": {
+    "previous": 6767,
+    "latest": 6800,
+    "change": 33
+  },
+  "health_zones": {
+    "previous_count": 64,
+    "latest_count": 64,
+    "new_health_zones": [],
+    "largest_increases": [
+      {
+        "health_zone": "Beni",
+        "change": 17,
+        "latest": 1443
+      },
+      {
+        "health_zone": "Mutwanga",
+        "change": 14,
+        "latest": 251
+      },
+      {
+        "health_zone": "Bunia",
+        "change": 9,
+        "latest": 2294
+      },
+      {
+        "health_zone": "Kalunguta",
+        "change": 8,
+        "latest": 170
+      },
+      {
+        "health_zone": "Rwampara",
+        "change": 3,
+        "latest": 1347
+      },
+      {
+        "health_zone": "Butembo",
+        "change": 3,
+        "latest": 393
+      },
+      {
+        "health_zone": "Kyondo",
+        "change": 3,
+        "latest": 82
+      },
+      {
+        "health_zone": "Mabalako",
+        "change": 3,
+        "latest": 200
+      }
+    ]
+  },
+  "response": {
+    "contact_followup_rate_previous": null,
+    "contact_followup_rate_latest": null,
+    "contacts_under_followup_latest": 0,
+    "contacts_seen_latest": 0,
+    "alerts_reported_latest": 0,
+    "alerts_investigated_latest": 0,
+    "alert_investigation_rate_latest": null,
+    "samples_analysed_latest": 0,
+    "positive_samples_latest": 0,
+    "travellers_total_latest": 0,
+    "travellers_screened_latest": 0,
+    "poe_screening_coverage_latest": null
+  },
+  "uganda": {
+    "as_of_date": "2026-07-28",
+    "confirmed_cases": 20,
+    "confirmed_deaths": 2,
+    "imported_cases": 15,
+    "local_cases": 5,
+    "new_cases_last_24h": 0,
+    "no_reported_increase_days": 53,
+    "last_reported_increase_date": "2026-06-05",
+    "trend_basis": "daily_confirmation_chart",
+    "trend_status": "no_recent_increase",
+    "source_url": "https://evd-daily.health.go.ug/"
+  }
+}
